@@ -2,7 +2,7 @@
 MoodApp est une application de développement personnel. Elle vous propose de classer vos actions ou vos choix en fonction de certains critères et de juger votre personnalité. Le but est de vous faire voir comment vous vous définissez.
 
 ## État de l'art
-![images](https://zupimages.net/viewer.php?id=20/14/l6er.png)
+![https://zupimages.net/up/20/14/l6er.png](https://zupimages.net/up/20/14/l6er.png)
 
 ## Les caractéristiques nécessaires à la PWA : 
 •	Progressive
@@ -129,7 +129,7 @@ Lors du passage en WPA ils ont gagné :
 Les WPA permettent d’améliorer les performances et l’expérience utilisateur ce qui permet de mieux satisfaire les clients, augmenter le taux de conversion, augmenter le temps que passent les clients sur le site, fidéliser les clients, augmenter le nombre d’adhésion et de réadhésion, mieux se rentabiliser à l’aide des pubs.
 
 ## Marché de l’application mobile
-![https://zupimages.net/up/20/14/bjmz.png](https://zupimages.net/viewer.php?id=20/14/5hp9.png)
+![https://zupimages.net/up/20/14/5hp9.png](https://zupimages.net/up/20/14/5hp9.png)
 
 L'institut Sensor Tower a livré son dernier rapport en la matière, pleins de données aussi intéressantes qu'impressionnantes. À commencer par les revenus globaux observés sur la première partie de l'année : 39 milliards de dollars, soit une hausse de 15,4 % comparée à l'an passé (34,4 milliards), décomposés de la manière suivante :
 
