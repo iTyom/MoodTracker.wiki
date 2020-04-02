@@ -140,12 +140,14 @@ Google Play Store : 14,2 milliards de dollars dépensés, contre 11,8 milliards 
 # Design du site
 ## Fonctionnement
 ### Qui ?
-
+L'application sera à destination des personnes voulant s'analyser permettant une meilleure connaissance de soi. L'application permettra d'apprendre à se connaitre et de faire émerger les forces et les faiblesses de l'utilisateur
 
 ### Quoi ?
+Il est compliqué et pas encore possible de quantifié les émotions et les humeurs, il n'existe aucun moyen automatique de le faire pour l'instant. C'est à l'utilisateur de le faire, ce qui demande dans un premier temps que l'utilisation ait commencé une démarche d'analyse de soi.
 
 
 ### Comment ?
+L'utilisateur, à chaque fois que ça semble nécessaire, écrit un message dans l'application qu'il pourra classé dans des catégories, ou des colonnes qu'il aura définit en amont. Deux catégories seront pré-enregistré : La catégorie Bienveillante, et la catégorie Malveillante.
 
 # Phase de conception
 ## Persona
