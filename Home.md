@@ -2,7 +2,7 @@
 MoodApp est une application de développement personnel. Elle vous propose de classer vos actions ou vos choix en fonction de certains critères et de juger votre personnalité. Le but est de vous faire voir comment vous vous définissez.
 
 ## État de l'art
-![](https://zupimages.net/viewer.php?id=20/14/l6er.png)
+![images](https://zupimages.net/viewer.php?id=20/14/l6er.png)
 
 ## Les caractéristiques nécessaires à la PWA : 
 •	Progressive
