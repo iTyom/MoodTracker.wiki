@@ -179,5 +179,5 @@ L’utilisateur, après avoir envoyé X messages pendants quelques jours pourra 
 * 	Choisir le message dans une des deux colonnes
 * 	Voir son côté dominant
 
-![](https://zupimages.net/viewer.php?id=20/14/luz6.png)
+![https://zupimages.net/up/20/14/luz6.png](https://zupimages.net/up/20/14/luz6.png)
 ![https://zupimages.net/up/20/14/bjmz.png](https://zupimages.net/up/20/14/bjmz.png)
