@@ -1,5 +1,3 @@
-
-# Phase de conception
 ## Persona
 ### Pierre
 Pierre 22 ans en couple, passionné des nouvelles technologies. Il joue aux jeux-vidéos, il a du mal à prendre des décisions et réfléchis longtemps lorsqu’il en prend. 
