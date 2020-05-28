@@ -11,12 +11,3 @@ Il est compliqué et pas encore possible de quantifié les émotions et les hume
 
 ### Comment ?
 L'utilisateur, à chaque fois que ça semble nécessaire, écrit un message dans l'application qu'il pourra classé dans des catégories, ou des colonnes qu'il aura définit en amont. Deux catégories seront pré-enregistré : La catégorie Bienveillante, et la catégorie Malveillante.
-
-## Sommaire
-1. Etat de l'art
-2. Phase de conception
-3. Installation
-4. Architecture
-5. Serveur
-6. Autorité de certification
-7. Client
